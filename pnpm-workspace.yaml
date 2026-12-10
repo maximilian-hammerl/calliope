@@ -13,11 +13,11 @@ minimumReleaseAgeStrict: false
 
 # A version more than one project uses, named `catalog:` in each of them.
 catalog:
-  "@types/node": 26.6.6
+  "@types/node": 26.6.11
   "@types/pg": 8.23.1
-  oxfmt: 0.78.0
-  oxlint: 1.93.0
-  oxlint-tsgolint: 7.0.2006
+  oxfmt: 0.82.0
+  oxlint: 1.97.0
+  oxlint-tsgolint: 7.0.2009
   pg: 8.23.1
   typescript: 6.0.3
   zod: 4.6.7
