@@ -204,13 +204,13 @@ importers:
     dependencies:
       '@hono/node-server':
         specifier: 2.1.6
-        version: 2.1.6(hono@4.13.17)
+        version: 2.1.6(hono@4.13.26)
       '@hono/structured-logger':
         specifier: 1.0.0
-        version: 1.0.0(hono@4.13.17)
+        version: 1.0.0(hono@4.13.26)
       '@hono/zod-openapi':
         specifier: 1.6.3
-        version: 1.6.3(hono@4.13.17)(zod@4.6.7)
+        version: 1.6.3(hono@4.13.26)(zod@4.6.7)
       '@logtape/logtape':
         specifier: 2.4.2
         version: 2.4.2
@@ -218,11 +218,11 @@ importers:
         specifier: 11.0.0
         version: 11.0.0
       hono:
-        specifier: 4.13.17
-        version: 4.13.17
+        specifier: 4.13.26
+        version: 4.13.26
       hono-rate-limiter:
         specifier: 0.5.4
-        version: 0.5.4(hono@4.13.17)
+        version: 0.5.4(hono@4.13.26)
       ioredis:
         specifier: 6.0.0
         version: 6.0.0(supports-color@7.2.0)
@@ -3120,8 +3120,8 @@ packages:
       unstorage:
         optional: true
 
-  hono@4.13.17:
-    resolution: {integrity: sha512-vZIcbkvjOR5hHRWERbGkr8fGfF0GGM1ooYkuH448iO3b2AdVEr3AXZSw4Z3Kn+1L5z0CVoVeyV29VGYmFh05kQ==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   hookable@5.5.3:
@@ -4998,25 +4998,25 @@ snapshots:
       '@floating-ui/utils': 0.2.12
       vue: 3.5.45(typescript@6.0.3)
 
-  '@hono/node-server@2.1.6(hono@4.13.17)':
+  '@hono/node-server@2.1.6(hono@4.13.26)':
     dependencies:
-      hono: 4.13.17
+      hono: 4.13.26
 
-  '@hono/structured-logger@1.0.0(hono@4.13.17)':
+  '@hono/structured-logger@1.0.0(hono@4.13.26)':
     dependencies:
-      hono: 4.13.17
+      hono: 4.13.26
 
-  '@hono/zod-openapi@1.6.3(hono@4.13.17)(zod@4.6.7)':
+  '@hono/zod-openapi@1.6.3(hono@4.13.26)(zod@4.6.7)':
     dependencies:
       '@asteasolutions/zod-to-openapi': 9.1.0(patch_hash=e973977d0d07372e4033271147837e0229e41cd1c50c9af83d2776ee82a5e262)(zod@4.6.7)
-      '@hono/zod-validator': 0.9.1(hono@4.13.17)(zod@4.6.7)
-      hono: 4.13.17
+      '@hono/zod-validator': 0.9.1(hono@4.13.26)(zod@4.6.7)
+      hono: 4.13.26
       openapi3-ts: 4.6.2
       zod: 4.6.7
 
-  '@hono/zod-validator@0.9.1(hono@4.13.17)(zod@4.6.7)':
+  '@hono/zod-validator@0.9.1(hono@4.13.26)(zod@4.6.7)':
     dependencies:
-      hono: 4.13.17
+      hono: 4.13.26
       zod: 4.6.7
 
   '@img/colour@1.1.0': {}
@@ -7178,11 +7178,11 @@ snapshots:
     dependencies:
       function-bind: 1.1.2
 
-  hono-rate-limiter@0.5.4(hono@4.13.17):
+  hono-rate-limiter@0.5.4(hono@4.13.26):
     dependencies:
-      hono: 4.13.17
+      hono: 4.13.26
 
-  hono@4.13.17: {}
+  hono@4.13.26: {}
 
   hookable@5.5.3: {}
 
